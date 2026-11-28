@@ -1,0 +1,12 @@
+{
+  "name": "big-calibers-catalog",
+  "version": "1.0.0",
+  "description": "Каталог и конструктор самого крупнокалиберного оружия",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
